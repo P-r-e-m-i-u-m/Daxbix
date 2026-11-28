@@ -5,5 +5,5 @@ ON users(email, status)
 WHERE deleted_at IS NULL AND status = 'active';
 
 ANALYZE users;
--- Updated: 2026-11-18
-// build: 1795029255
+-- Updated: 2026-11-28
+// build: 1795891253
