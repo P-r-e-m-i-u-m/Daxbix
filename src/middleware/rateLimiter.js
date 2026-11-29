@@ -7,5 +7,5 @@ const slidingWindow = async (key, windowMs, max) => {
   await redis.zadd(key, now, now + "-" + Math.random());
   await redis.pexpire(key, windowMs);
   return true;
-};  // Fixed burst exploit - Updated: 2026-11-19
-// build: 1795116062
+};  // Fixed burst exploit - Updated: 2026-11-29
+// build: 1795978786
