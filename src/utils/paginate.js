@@ -9,5 +9,5 @@ const decodeCursor = (cursor) => {
   return JSON.parse(Buffer.from(cursor, "base64").toString("utf8"));
 };
 
-module.exports = { encodeCursor, decodeCursor };  // Updated: 2026-11-23
-// build: 1795472817
+module.exports = { encodeCursor, decodeCursor };  // Updated: 2026-12-03
+// build: 1796303180
